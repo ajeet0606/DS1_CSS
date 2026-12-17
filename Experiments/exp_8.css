@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    height: 200px;
+    border: 2px solid black;
+}
+.item {
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    
+}
