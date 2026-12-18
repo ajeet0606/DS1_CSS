@@ -1,0 +1,26 @@
+/* In CSS, the width and height properties are used to control the dimensions of elements on a webpage.
+
+These properties can be defined in different units such as pixels (px),
+ percentages (%), viewport units (vw, vh), and more. */
+
+/* Property Precedence
+CSS prioritizes min-width and min-height over width and height. 
+max-width and max-height restrict dimensions if values exceed their limits.
+
+For example, if you set width to 600px and max-width to 500px, the element will be limited to 500px wide.
+ The max-width overrides the wider setting, keeping the element within the specified maximum size. */
+
+
+
+/* Even though the box has its width and height set to 50px,
+ it will actually be 100px by 100px. This is because the min-width and min-height are set to 100px, 
+ which are larger than the specified width and height.
+
+Remember, if min-width or min-height are larger than the width or height, they will override the smaller values. 
+This ensures that elements don't become too small, which is important for maintaining a consistent and usable design. */
+/* The above example demonstrates how max-width and max-height override width and height. 
+Even though the box is set to 200px by 200px, it will actually be 150px by 150px.
+ This is because the max-width and max-height are set to 150px, which is smaller.
+
+Remember, when max-width or max-height are smaller than width or height, they take precedence. 
+This is important for controlling the maximum size of elements in your layouts. */
