@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">shopease</div>
+        <input type="checkbox"
+id="menu-toggle">
+class="hamburger;
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+<!-- 
+         * is universal selector which selects all the elements in the document.
+          It is used to apply styles to all elements on the page. 
+          The universal selector is represented by an asterisk (*) and can be used in CSS to target all elements,
+           regardless of their type or class. For example, you can use it to set a default font size or margin for all elements on the page.
+            However, it should be used with caution as it can have performance implications if overused.  -->
+    <!-- postion relative ka mtlb hota kisi element ko khali kiya toh uskey jagah 
+    koi or element na le 
+    postion absolute pe dursa element aa sakta hn -->
+
+
+
+    <!-- elment selector ki propety  -->
+
+    text-decoration: none;
+
+<!--     
+    Hamburger 
+    display: none;
+    font-size: 2rem;
+    cursor: pointer; -->
+
+    <!-- #menu-toggle{
+        display: none;
+    } -->
+
+
+<!-- 
+
+        Mobile first design
+        @media (max-width : 768px) {
+            .menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #333;
+            }
+            .menu li {
+                text-align: center;
+                padding: 1rem 0;
+            }
+            .menu li a {
+                color: #fff;
+            }
+            .hamburger {
+                display: block;
+            }
+        } -->
+
+
+        <!-- show menu when checkbox is checked
+        #menu-toggle box ko check krne pe menu show ho jaye ga
+        #menu-toggle:checked + .hamburger + .nav-links{
+            display: flex;
+        } -->
+
+    </nav>
+</body>
+</html>
